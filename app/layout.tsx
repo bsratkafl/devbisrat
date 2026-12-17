@@ -16,6 +16,9 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   title: "DevFlow",
   description: "A communit-driven plaform for asking and answering programming questions.",
+  icons: {
+    icon:"/images/site-logo.svg"
+  }
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
